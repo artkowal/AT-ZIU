@@ -44,7 +44,7 @@ export function FAQ() {
         <Accordion type="single" collapsible className="w-full">
           {questions.map((item, idx) => (
             <AccordionItem key={idx} value={`item-${idx}`}>
-              <AccordionTrigger className="text-left text-base font-semibold text-foreground hover:text-primary">
+              <AccordionTrigger className="text-left text-base font-semibold text-foreground hover:text-primary cursor-pointer">
                 {item.q}
               </AccordionTrigger>
               <AccordionContent className="text-sm text-muted-foreground leading-relaxed">
